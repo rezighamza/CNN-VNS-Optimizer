@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+pip-selfcheck.json
+
+# IDE config files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+
+# Log files and results
+*.log
+*.txt
+*.png
